@@ -16,5 +16,7 @@ public class Main {
                 + "\ntext.contains(\"Programming\"): " + text.contains("Programming") + "\n");
         System.out.println("String.startsWith() - Tests if this string starts with the specified prefix."
                 + "\ntext.starsWith(\"Java\"): " + text.trim().startsWith("Java") + "\n");
+        System.out.println("String.endsWith() - Tests if this string ends with the specified suffix."
+                + "\ntext.endsWith(\"!\"): " + text.trim().endsWith("!") + "\n");
     }
 }
