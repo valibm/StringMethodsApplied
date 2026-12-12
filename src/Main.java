@@ -18,5 +18,8 @@ public class Main {
                 + "\ntext.starsWith(\"Java\"): " + text.trim().startsWith("Java") + "\n");
         System.out.println("String.endsWith() - Tests if this string ends with the specified suffix."
                 + "\ntext.endsWith(\"!\"): " + text.trim().endsWith("!") + "\n");
+        System.out.println("String.substrin() - Returns a string that is a substring of this string."
+                + "\ntext.substring(4, 15): " + text.trim().substring(5, 16));
+
     }
 }
