@@ -3,9 +3,10 @@ public class Main {
         String text = " Java Programming is AWESOME! ";
 
         System.out.println("String.trim(): Removes the empty space from the beginning and the end of a string."
-                + "\ntext: " + text + "\ntext.trim(): " + text.trim());
+                + "\ntext: " + text + "\ntext.trim(): " + text.trim() + "\n");
         System.out.println("String.length(): Returns the length of a string." + "\ntext.length(): "
-                + text.length());
-
+                + text.trim().length() + "\n");
+        System.out.println("String.toUpperCase(): Turns every lowercase character into an uppercase character in a string."
+                + "\ntext.toUpperCase(): " + text.trim().toUpperCase() + "\n");
     }
 }
