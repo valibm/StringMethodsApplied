@@ -19,7 +19,8 @@ public class Main {
         System.out.println("String.endsWith() - Tests if this string ends with the specified suffix."
                 + "\ntext.endsWith(\"!\"): " + text.trim().endsWith("!") + "\n");
         System.out.println("String.substrin() - Returns a string that is a substring of this string."
-                + "\ntext.substring(4, 15): " + text.trim().substring(5, 16));
-
+                + "\ntext.substring(4, 15): " + text.trim().substring(5, 16) + "\n");
+        System.out.println("String.indexOf() - Returns the index within this string of the first occurrence of the specified substring."
+                + "\ntext.indexOf(\"is\"): " + text.trim().indexOf("is") + "\n");
     }
 }
