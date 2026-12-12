@@ -14,5 +14,7 @@ public class Main {
                 + "\ntext.replace(\"Java\", \"Python\"): " + text.trim().replace("Java", "Python") + "\n");
         System.out.println("String.contains() - Returns true if and only if this string contains the specified sequence of char values."
                 + "\ntext.contains(\"Programming\"): " + text.contains("Programming") + "\n");
+        System.out.println("String.startsWith() - Tests if this string starts with the specified prefix."
+                + "\ntext.starsWith(\"Java\"): " + text.trim().startsWith("Java") + "\n");
     }
 }
