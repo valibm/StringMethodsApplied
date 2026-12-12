@@ -8,5 +8,7 @@ public class Main {
                 + text.trim().length() + "\n");
         System.out.println("String.toUpperCase(): Turns every lowercase character into an uppercase character in a string."
                 + "\ntext.toUpperCase(): " + text.trim().toUpperCase() + "\n");
+        System.out.println("String.toLowerCase(): Turns every uppercase character into a lowercase character in a string."
+                + "\ntext.toLowerCase(): " + text.trim().toLowerCase() + "\n");
     }
 }
